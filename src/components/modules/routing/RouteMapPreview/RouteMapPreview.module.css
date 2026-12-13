@@ -1,0 +1,349 @@
+.container {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-width: 0;
+  margin-top: calc(var(--ui-scale) * 17px);
+  padding: calc(var(--ui-scale) * 19px);
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: calc(var(--radius) * 1.08);
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.88),
+    rgba(235, 246, 238, 0.65)
+  );
+  box-shadow:
+    var(--sp-glass-shadow),
+    inset 1px 1px 0 rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(18px) saturate(145%);
+  -webkit-backdrop-filter: blur(18px) saturate(145%);
+  transition: box-shadow var(--transition-normal);
+}
+
+.container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: linear-gradient(
+    125deg,
+    rgba(255, 255, 255, 0.55),
+    transparent 45%
+  );
+  pointer-events: none;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(var(--ui-scale) * 10px);
+  margin-bottom: calc(var(--ui-scale) * 13px);
+  padding-bottom: calc(var(--ui-scale) * 12px);
+  border-bottom: 1px solid var(--line);
+}
+
+.headerContent {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--ui-scale) * 4px);
+  min-width: 0;
+}
+
+.headerContent h2 {
+  margin: 0;
+  color: var(--ink);
+  font-size: calc(var(--font-scale) * 14px);
+  font-weight: 800;
+  line-height: 1.8;
+}
+
+.headerContent p {
+  margin: 0;
+  color: var(--muted);
+  font-size: calc(var(--font-scale) * 10px);
+  line-height: 1.8;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  padding:
+    calc(var(--ui-scale) * 4px)
+    calc(var(--ui-scale) * 10px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 999px;
+  background: linear-gradient(
+    145deg,
+    #f4fcf7,
+    #e0f2e7
+  );
+  color: var(--green);
+  font-size: calc(var(--font-scale) * 9px);
+  font-weight: 800;
+  white-space: nowrap;
+  box-shadow:
+    var(--sp-neo-raised),
+    inset 1px 1px 0 white;
+}
+
+.statusDot {
+  width: 6px;
+  height: 6px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--green);
+}
+
+.map {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: calc(var(--ui-scale) * 15px);
+  background: #e8eee7;
+  box-shadow:
+    inset 5px 5px 15px rgba(43, 83, 60, 0.08),
+    inset -5px -5px 15px rgba(255, 255, 255, 0.8);
+}
+
+.mapActions {
+  position: absolute;
+  z-index: 500;
+  top: calc(var(--ui-scale) * 12px);
+  right: calc(var(--ui-scale) * 12px);
+  display: flex;
+  align-items: center;
+  gap: calc(var(--ui-scale) * 8px);
+}
+
+.locationButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(var(--ui-scale) * 38px);
+  height: calc(var(--ui-scale) * 38px);
+  padding: 0;
+  background: rgba(255, 255, 255, 0.96);
+  color: var(--green);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: calc(var(--ui-scale) * 11px);
+  box-shadow: var(--sp-neo-raised);
+  cursor: pointer;
+  transition: var(--transition-normal);
+}
+
+.locationButton svg {
+  width: calc(var(--ui-scale) * 19px);
+  height: calc(var(--ui-scale) * 19px);
+}
+
+.locationButton:hover {
+  background: var(--mint);
+  color: var(--green2);
+}
+
+.locationButton:active {
+  transform: scale(0.94);
+}
+
+.locationButton:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
+}
+
+.locationButton:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.locationButton:disabled svg {
+  animation: locationLoading 1.4s ease-in-out infinite;
+}
+
+.locationButton.active,
+.locationButton.active:hover {
+  background: var(--green);
+  color: #ffffff;
+  border-color: var(--green);
+  box-shadow: var(--sp-neo-inset);
+}
+
+.footer {
+  width: 100%;
+  min-width: 0;
+  margin-top: calc(var(--ui-scale) * 12px);
+}
+
+@keyframes locationLoading {
+  0% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.35;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .container:hover {
+    box-shadow:
+      0 22px 52px rgba(28, 57, 48, 0.095),
+      0 3px 10px rgba(28, 57, 48, 0.035),
+      inset 1px 1px 0 white;
+  }
+}
+
+@media (max-width: 1199.98px) {
+  .container {
+    margin-top: 17px;
+    padding: 20px;
+  }
+
+  .map {
+    height: 280px;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .container {
+    margin-top: 16px;
+    padding: 17px;
+  }
+
+  .map {
+    height: 260px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .container {
+    margin-top: 14px;
+    padding: 14px;
+    backdrop-filter: blur(16px) saturate(140%);
+    -webkit-backdrop-filter: blur(16px) saturate(140%);
+  }
+
+  .header {
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+  }
+
+  .map {
+    height: 240px;
+  }
+
+  .footer {
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .container {
+    margin-top: 12px;
+    padding: 12px;
+  }
+
+  .headerContent h2 {
+    font-size: calc(var(--font-scale) * 13px);
+  }
+
+  .headerContent p {
+    font-size: calc(var(--font-scale) * 9px);
+  }
+
+  .status {
+    padding: 5px 9px;
+  }
+
+  .map {
+    height: 220px;
+  }
+
+  .mapActions {
+    top: 10px;
+    right: 10px;
+    gap: 7px;
+  }
+
+  .locationButton {
+    width: 36px;
+    height: 36px;
+  }
+
+  .footer {
+    margin-top: 9px;
+  }
+}
+
+@media (max-width: 399.98px) {
+  .container {
+    margin-top: 10px;
+    padding: 10px;
+  }
+
+  .header {
+    gap: 8px;
+  }
+
+  .headerContent h2 {
+    font-size: calc(var(--font-scale) * 12px);
+  }
+
+  .headerContent p {
+    font-size: calc(var(--font-scale) * 8px);
+  }
+
+  .status {
+    padding: 4px 7px;
+    font-size: 9px;
+  }
+
+  .map {
+    height: 200px;
+  }
+
+  .mapActions {
+    top: 8px;
+    right: 8px;
+    gap: 6px;
+  }
+
+  .locationButton {
+    width: 34px;
+    height: 34px;
+  }
+
+  .locationButton svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .footer {
+    margin-top: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .container,
+  .locationButton {
+    transition: none;
+  }
+
+  .locationButton:active {
+    transform: none;
+  }
+
+  .locationButton:disabled svg {
+    animation: none;
+  }
+}

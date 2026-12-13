@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {aStar} from '../src/algorithms/aStar.js';
+import {analyzeGraphConnectivity} from '../src/services/graph/graphConnectivity.js';
+import {planRoute} from '../src/services/routing/routingService.js';
+const vertices=new Map(['A','B','C'].map(id=>[id,{}]));
+const adjacencyList=new Map([['A',[{from:'A',to:'B',weight:5},{from:'A',to:'C',weight:1}]],['C',[{from:'C',to:'B',weight:1}]],['B',[]]]);
+const graph={vertices,adjacencyList};
+test('optimal path and blocked edge',()=>{assert.deepEqual(aStar(graph,'A','B').path,['A','C','B']);assert.equal(aStar(graph,'A','B').cost,2);assert.equal(aStar(graph,'B','A'),null);assert.equal(aStar(graph,'A','A').cost,0);assert.equal(aStar(graph,'A','B',{cost:e=>e.to==='C'?Infinity:e.weight}).cost,5);});
+test('SCC regression',()=>assert.equal(analyzeGraphConnectivity(graph).componentCount,3));
+test('real graph route and capacity',()=>{const r=planRoute({latitude:37.5527,longitude:45.0761,people:2,mode:'car'});assert.ok(r.distanceMeters>0);assert.ok(r.shelter.availableCapacity>=2);assert.ok(r.shelter.accessibility.vehicle);assert.throws(()=>planRoute({latitude:0,longitude:0}));});

@@ -1,0 +1,58 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  gap: calc(var(--ui-scale)*17px);
+  animation: pageIn .48s cubic-bezier(.2,.75,.25,1) both;
+}
+
+@keyframes pageIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+    filter: blur(3px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+@media (max-width:1199.98px) {
+  .container {
+    gap: 17px;
+  }
+}
+
+@media (max-width:991.98px) {
+  .container {
+    gap: 16px;
+  }
+}
+
+@media (max-width:767.98px) {
+  .container {
+    gap: 14px;
+  }
+}
+
+@media (max-width:575.98px) {
+  .container {
+    gap: 12px;
+  }
+}
+
+@media (max-width:399.98px) {
+  .container {
+    gap: 10px;
+  }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  .container {
+    animation: none;
+  }
+}

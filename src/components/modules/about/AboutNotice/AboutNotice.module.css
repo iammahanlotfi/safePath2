@@ -1,0 +1,37 @@
+.container {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: calc(var(--ui-scale)*16px);
+  border: 1px solid #f0dfb8;
+  border-radius: var(--radius);
+  background: linear-gradient(145deg,#fffaf0,#faeecf);
+  box-shadow: var(--sp-glass-shadow);
+}
+
+.container svg {
+  flex-shrink: 0;
+  width: 25px;
+  height: 25px;
+  color: #976500;
+}
+
+.container h2 {
+  margin: 0 0 5px;
+  color: #805600;
+  font-size: calc(var(--font-scale)*12px);
+}
+
+.container p {
+  margin: 0;
+  color: #75613a;
+  font-size: calc(var(--font-scale)*11px);
+  line-height: 2;
+}
+
+@media (max-width:575.98px) {
+  .container {
+    padding: 12px;
+    gap: 9px;
+  }
+}

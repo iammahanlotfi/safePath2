@@ -1,0 +1,186 @@
+.marker {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+}
+
+.dot {
+  position: relative;
+  z-index: 2;
+  width: 20px;
+  height: 20px;
+  background: var(--green);
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  box-shadow:
+    0 3px 8px rgba(0, 0, 0, 0.2),
+    0 0 0 3px rgba(16, 135, 94, 0.15);
+}
+
+.pulse {
+  position: absolute;
+  z-index: 1;
+  width: 36px;
+  height: 36px;
+  background: var(--green);
+  border-radius: 50%;
+  opacity: 0.18;
+  pointer-events: none;
+  animation: locationPulse 2.4s ease-out infinite;
+}
+
+.accuracyCircle {
+  stroke: var(--green);
+  stroke-opacity: 0.45;
+  fill: var(--green);
+}
+
+.locationPopup {
+  font-family: var(--font-vazir, Vazirmatn), Vazir, sans-serif;
+}
+
+.locationPopup :global(.leaflet-popup-content-wrapper) {
+  padding: 0;
+  background: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: calc(16px * var(--ui-scale));
+  box-shadow: var(--sp-glass-shadow);
+}
+
+.locationPopup :global(.leaflet-popup-content) {
+  margin: 0;
+  padding: 0;
+  font-family: inherit;
+  line-height: 1.8;
+}
+
+.locationPopup :global(.leaflet-popup-tip) {
+  background: #ffffff;
+}
+
+.locationPopup :global(.leaflet-popup-close-button),
+.locationPopup :global(.leaflet-popup-close-button:hover) {
+  top: 8px;
+  left: 8px;
+  right: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  background: var(--mint) !important;
+  color: var(--muted) !important;
+  border-radius: 7px;
+  font-family: inherit;
+  font-size: 17px;
+  line-height: 1;
+  box-shadow: none !important;
+  transform: none !important;
+  opacity: 1 !important;
+  text-decoration: none !important;
+  transition: none !important;
+  animation: none !important;
+  cursor: pointer;
+}
+
+.popup {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: calc(8px * var(--ui-scale));
+  min-width: 160px;
+  padding: calc(16px * var(--ui-scale));
+  font-family: inherit;
+  text-align: right;
+}
+
+.popupTitle {
+  margin: 0;
+  padding-left: 20px;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: calc(13px * var(--font-scale));
+  font-weight: 700;
+  line-height: 1.8;
+}
+
+.popup .popupDescription {
+  margin: 0;
+  padding: calc(7px * var(--ui-scale)) calc(10px * var(--ui-scale));
+  background: var(--mint);
+  color: var(--green);
+  border: 1px solid rgba(16, 135, 94, 0.08);
+  border-radius: calc(9px * var(--ui-scale));
+  font-family: inherit;
+  font-size: calc(11px * var(--font-scale));
+  font-weight: 500;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.popupAccuracy {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: calc(6px * var(--ui-scale)) calc(10px * var(--ui-scale));
+  background: rgba(16, 135, 94, 0.1);
+  color: var(--green);
+  border: 1px solid rgba(16, 135, 94, 0.08);
+  border-radius: calc(9px * var(--ui-scale));
+  font-family: inherit;
+  font-size: calc(10px * var(--font-scale));
+  font-weight: 600;
+  line-height: 1.8;
+  text-align: center;
+}
+
+@keyframes locationPulse {
+  0% {
+    transform: scale(0.65);
+    opacity: 0.3;
+  }
+
+  75% {
+    transform: scale(1.15);
+    opacity: 0;
+  }
+
+  100% {
+    transform: scale(1.15);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .popup {
+    min-width: 150px;
+    padding: 14px;
+    gap: 7px;
+  }
+}
+
+@media (max-width: 399.98px) {
+  .popup {
+    min-width: 140px;
+    padding: 12px;
+    gap: 6px;
+  }
+
+  .popup .popupDescription {
+    padding: 6px 8px;
+  }
+
+  .popupAccuracy {
+    padding: 5px 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pulse {
+    animation: none;
+    opacity: 0.18;
+  }
+}

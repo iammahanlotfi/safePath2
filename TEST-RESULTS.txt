@@ -1,0 +1,151 @@
+TAP version 13
+# (node:848) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///tmp/sp/SafePath-main/src/algorithms/aStar.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /tmp/sp/SafePath-main/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: optimal path and blocked edge
+ok 1 - optimal path and blocked edge
+  ---
+  duration_ms: 3.088946
+  type: 'test'
+  ...
+# Subtest: SCC regression
+ok 2 - SCC regression
+  ---
+  duration_ms: 0.396578
+  type: 'test'
+  ...
+# Subtest: real graph route and capacity
+ok 3 - real graph route and capacity
+  ---
+  duration_ms: 2490.749511
+  type: 'test'
+  ...
+# (node:854) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///tmp/sp/SafePath-main/src/services/graph/graphBuilder.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /tmp/sp/SafePath-main/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Graph Build Time: 188.402ms
+# Connectivity Analysis Time: 212.937ms
+# Graph Connectivity Summary:
+# ┌───────────────────────────────┬────────┐
+# │ (index)                       │ Values │
+# ├───────────────────────────────┼────────┤
+# │ totalVertices                 │ 42055  │
+# │ totalEdges                    │ 83955  │
+# │ componentCount                │ 350    │
+# │ largestComponent              │ 40936  │
+# │ shelters                      │ 124    │
+# │ shelterComponents             │ 1      │
+# │ sheltersInLargestComponent    │ 124    │
+# │ reachableFromLargestComponent │ 41074  │
+# └───────────────────────────────┴────────┘
+# Shelter Component Distribution:
+# ┌─────────┬─────────────┬──────────────┐
+# │ (index) │ componentId │ shelterCount │
+# ├─────────┼─────────────┼──────────────┤
+# │ 0       │ 216         │ 124          │
+# └─────────┴─────────────┴──────────────┘
+# Shelter Reachability:
+# ┌─────────────────────┬───────────┐
+# │ (index)             │ Values    │
+# ├─────────────────────┼───────────┤
+# │ totalShelters       │ 124       │
+# │ reachableShelters   │ 124       │
+# │ unreachableShelters │ 0         │
+# │ reachablePercentage │ '100.00%' │
+# └─────────────────────┴───────────┘
+# Unreachable Shelters:
+# ┌─────────┐
+# │ (index) │
+# ├─────────┤
+# └─────────┘
+# Graph Connectivity Tests Passed.
+# Subtest: tests/graph-connectivity.test.mjs
+ok 2 - tests/graph-connectivity.test.mjs
+  ---
+  duration_ms: 2349.994304
+  type: 'test'
+  ...
+# (node:855) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///tmp/sp/SafePath-main/src/services/graph/graphBuilder.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /tmp/sp/SafePath-main/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Graph Build Time: 262.346ms
+# Graph Summary:
+# ┌───────────────┬────────┐
+# │ (index)       │ Values │
+# ├───────────────┼────────┤
+# │ vertices      │ 42055  │
+# │ edges         │ 83955  │
+# │ adjacencyList │ 42055  │
+# └───────────────┴────────┘
+# Sample Vertex:
+# { id: 832409063, lat: 37.5663914, lon: 45.0775698 }
+# Sample Edges:
+# [
+#   {
+#     from: 832409063,
+#     to: 4890378313,
+#     weight: 53.62232830412235,
+#     distance: 53.62232830412235,
+#     wayId: 69552030,
+#     tags: { highway: 'residential', name: '۱۷', surface: 'asphalt' }
+#   },
+#   {
+#     from: 832409063,
+#     to: 6060307850,
+#     weight: 40.97716646619242,
+#     distance: 40.97716646619242,
+#     wayId: 69552100,
+#     tags: { highway: 'secondary', name: 'شهید صدوقی', surface: 'asphalt' }
+#   },
+#   {
+#     from: 832409063,
+#     to: 2782844437,
+#     weight: 25.322702298374136,
+#     distance: 25.322702298374136,
+#     wayId: 69552100,
+#     tags: { highway: 'secondary', name: 'شهید صدوقی', surface: 'asphalt' }
+#   }
+# ]
+# All graph integrity checks passed.
+# Subtest: tests/graph.test.mjs
+ok 3 - tests/graph.test.mjs
+  ---
+  duration_ms: 431.27292
+  type: 'test'
+  ...
+# (node:881) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///tmp/sp/SafePath-main/src/services/graph/graphBuilder.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /tmp/sp/SafePath-main/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Graph Build Time: 137.384ms
+# Shelter Snapping Time: 1.818s
+# Shelter Snapping Summary:
+# ┌─────────────────┬───────────┐
+# │ (index)         │ Values    │
+# ├─────────────────┼───────────┤
+# │ totalShelters   │ 124       │
+# │ connected       │ 124       │
+# │ tooFar          │ 0         │
+# │ averageDistance │ '26.67 m' │
+# │ minimumDistance │ '4.61 m'  │
+# │ maximumDistance │ '79.19 m' │
+# └─────────────────┴───────────┘
+# All shelter graph snapping tests passed.
+# Subtest: tests/shelter-graph.test.mjs
+ok 4 - tests/shelter-graph.test.mjs
+  ---
+  duration_ms: 2070.654502
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2670.100471

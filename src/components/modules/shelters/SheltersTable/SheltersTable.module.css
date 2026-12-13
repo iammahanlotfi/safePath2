@@ -1,0 +1,383 @@
+.container {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-width: 0;
+  padding: calc(var(--ui-scale) * 19px);
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: calc(var(--radius) * 1.08);
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.88),
+    rgba(235, 246, 238, 0.65)
+  );
+  box-shadow:
+    var(--sp-glass-shadow),
+    inset 1px 1px 0 rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(18px) saturate(145%);
+  -webkit-backdrop-filter: blur(18px) saturate(145%);
+}
+
+.container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: linear-gradient(
+    125deg,
+    rgba(255, 255, 255, 0.55),
+    transparent 55%
+  );
+  pointer-events: none;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(var(--ui-scale) * 15px);
+  margin-bottom: calc(var(--ui-scale) * 15px);
+  padding-bottom: calc(var(--ui-scale) * 12px);
+  border-bottom: 1px solid var(--line);
+}
+
+.headerContent {
+  min-width: 0;
+}
+
+.headerContent h2 {
+  margin: 0;
+  color: var(--ink);
+  font-size: calc(var(--font-scale) * 14px);
+  font-weight: 800;
+  line-height: 1.8;
+}
+
+.headerContent p {
+  margin: calc(var(--ui-scale) * 4px) 0 0;
+  color: var(--muted);
+  font-size: calc(var(--font-scale) * 10px);
+  font-weight: 500;
+  line-height: 1.9;
+}
+
+.searchBox {
+  display: flex;
+  align-items: center;
+  width: calc(var(--ui-scale) * 230px);
+  min-width: 0;
+  flex-shrink: 0;
+  gap: 10px;
+  padding: 11px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: calc(var(--ui-scale) * 10px);
+  background: linear-gradient(
+    145deg,
+    rgba(237, 244, 238, 0.8),
+    rgba(255, 255, 255, 0.85)
+  );
+  box-shadow: var(--sp-neo-inset);
+  transition:
+    border-color var(--transition-normal),
+    box-shadow var(--transition-normal);
+}
+
+.searchBox:focus-within {
+  border-color: #66b69f;
+  box-shadow:
+    var(--sp-neo-inset),
+    0 0 0 3px rgba(11, 155, 124, 0.1);
+}
+
+.searchIcon {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  color: var(--green);
+}
+
+.searchBox input {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: calc(var(--font-scale) * 10px);
+  font-weight: 500;
+}
+
+.searchBox input::placeholder {
+  color: var(--muted);
+}
+
+.clearButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  transition:
+    background var(--transition-normal),
+    color var(--transition-normal);
+}
+
+.clearButton svg {
+  width: 16px;
+  height: 16px;
+}
+
+.clearButton:hover {
+  background: var(--mint);
+  color: var(--green);
+}
+
+.clearButton:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+.tableWrapper {
+  width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: calc(var(--ui-scale) * 12px);
+  background: rgba(255, 255, 255, 0.45);
+  scrollbar-width: thin;
+  scrollbar-color: #b6d2c4 transparent;
+}
+
+.table {
+  width: 100%;
+  min-width: 720px;
+  border-collapse: collapse;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.table th,
+.table td {
+  padding: calc(var(--ui-scale) * 13px)
+    calc(var(--ui-scale) * 14px);
+  vertical-align: middle;
+}
+
+.table thead {
+  background: rgba(230, 245, 239, 0.85);
+}
+
+.table th {
+  color: #52635d;
+  font-size: calc(var(--font-scale) * 10px);
+  font-weight: 800;
+}
+
+.table td {
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-size: calc(var(--font-scale) * 10px);
+  font-weight: 500;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.table tbody tr {
+  transition: background var(--transition-normal);
+}
+
+.table .shelterName {
+  font-weight: 800;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  border-radius: 30px;
+  font-size: calc(var(--font-scale) * 9px);
+  font-weight: 800;
+  line-height: 1.8;
+}
+
+.statusDot {
+  flex-shrink: 0;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.available {
+  background: #e6f5ef;
+  color: #087f68;
+}
+
+.limited {
+  background: #fff3d8;
+  color: #976500;
+}
+
+.full {
+  background: #fce8e5;
+  color: #b94a42;
+}
+
+.distance {
+  display: inline-block;
+  color: var(--green);
+  font-weight: 800;
+}
+
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 45px 15px;
+  text-align: center;
+  white-space: normal;
+}
+
+.emptyState svg {
+  width: 36px;
+  height: 36px;
+  margin-bottom: 5px;
+  color: var(--green);
+}
+
+.emptyState h3 {
+  margin: 0;
+  color: var(--ink);
+  font-size: calc(var(--font-scale) * 12px);
+  font-weight: 800;
+}
+
+.emptyState p {
+  margin: 0;
+  color: var(--muted);
+  font-size: calc(var(--font-scale) * 10px);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .table tbody tr:hover {
+    background: rgba(230, 245, 239, 0.65);
+  }
+}
+
+@media (max-width: 1199.98px) {
+  .container {
+    padding: 20px;
+  }
+
+  .table th,
+  .table td {
+    padding: 15px 14px;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .container {
+    padding: 17px;
+  }
+
+  .searchBox {
+    width: 230px;
+  }
+
+  .table th,
+  .table td {
+    padding: 13px 12px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .container {
+    padding: 14px;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  .searchBox {
+    width: 100%;
+  }
+
+  .table {
+    min-width: 650px;
+  }
+
+  .table th,
+  .table td {
+    padding: 12px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .container {
+    padding: 12px;
+  }
+
+  .searchBox {
+    padding: 10px 12px;
+  }
+
+  .table {
+    min-width: 600px;
+  }
+
+  .status {
+    padding: 5px 9px;
+  }
+
+  .emptyState {
+    padding: 30px 12px;
+  }
+}
+
+@media (max-width: 399.98px) {
+  .container {
+    padding: 10px;
+  }
+
+  .header {
+    gap: 10px;
+  }
+
+  .searchBox {
+    padding: 9px 10px;
+  }
+
+  .table th,
+  .table td {
+    padding: 11px 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .searchBox,
+  .clearButton,
+  .table tbody tr {
+    transition: none;
+  }
+}

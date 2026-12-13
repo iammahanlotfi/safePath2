@@ -1,0 +1,2110 @@
+[
+  {
+    "id": "shelter-001",
+    "name": "پناهگاه امن شماره 001",
+    "latitude": 37.5452331,
+    "longitude": 45.0664919,
+    "capacity": 384,
+    "occupied": 138,
+    "availableCapacity": 246,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 001",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-002",
+    "name": "پناهگاه امن شماره 002",
+    "latitude": 37.5627626,
+    "longitude": 45.0668529,
+    "capacity": 258,
+    "occupied": 125,
+    "availableCapacity": 133,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 002",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-003",
+    "name": "پناهگاه امن شماره 003",
+    "latitude": 37.5350441,
+    "longitude": 45.0980973,
+    "capacity": 318,
+    "occupied": 164,
+    "availableCapacity": 154,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 003",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-004",
+    "name": "پناهگاه امن شماره 004",
+    "latitude": 37.5438712,
+    "longitude": 45.0472809,
+    "capacity": 447,
+    "occupied": 427,
+    "availableCapacity": 20,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 004",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-005",
+    "name": "پناهگاه امن شماره 005",
+    "latitude": 37.5436928,
+    "longitude": 45.0475696,
+    "capacity": 164,
+    "occupied": 155,
+    "availableCapacity": 9,
+    "status": "unavailable",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 005",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-006",
+    "name": "پناهگاه امن شماره 006",
+    "latitude": 37.566884,
+    "longitude": 45.0926212,
+    "capacity": 80,
+    "occupied": 2,
+    "availableCapacity": 78,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 006",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-007",
+    "name": "پناهگاه امن شماره 007",
+    "latitude": 37.5615548,
+    "longitude": 45.077129,
+    "capacity": 381,
+    "occupied": 263,
+    "availableCapacity": 118,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 007",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-008",
+    "name": "پناهگاه امن شماره 008",
+    "latitude": 37.5478243,
+    "longitude": 45.0645836,
+    "capacity": 230,
+    "occupied": 165,
+    "availableCapacity": 65,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 008",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-009",
+    "name": "پناهگاه امن شماره 009",
+    "latitude": 37.548053,
+    "longitude": 45.0700087,
+    "capacity": 114,
+    "occupied": 99,
+    "availableCapacity": 15,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 009",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-010",
+    "name": "پناهگاه امن شماره 010",
+    "latitude": 37.5220571,
+    "longitude": 45.050557,
+    "capacity": 299,
+    "occupied": 299,
+    "availableCapacity": 0,
+    "status": "full",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 010",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-011",
+    "name": "پناهگاه امن شماره 011",
+    "latitude": 37.5597443,
+    "longitude": 45.08481,
+    "capacity": 89,
+    "occupied": 19,
+    "availableCapacity": 70,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 011",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-012",
+    "name": "پناهگاه امن شماره 012",
+    "latitude": 37.5376984,
+    "longitude": 45.0726826,
+    "capacity": 182,
+    "occupied": 182,
+    "availableCapacity": 0,
+    "status": "full",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 012",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-013",
+    "name": "پناهگاه امن شماره 013",
+    "latitude": 37.5374113,
+    "longitude": 45.0511835,
+    "capacity": 452,
+    "occupied": 447,
+    "availableCapacity": 5,
+    "status": "unavailable",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 013",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-014",
+    "name": "پناهگاه امن شماره 014",
+    "latitude": 37.5237851,
+    "longitude": 45.0351349,
+    "capacity": 151,
+    "occupied": 136,
+    "availableCapacity": 15,
+    "status": "unavailable",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 014",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-015",
+    "name": "پناهگاه امن شماره 015",
+    "latitude": 37.5456385,
+    "longitude": 45.1052478,
+    "capacity": 203,
+    "occupied": 192,
+    "availableCapacity": 11,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 015",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-016",
+    "name": "پناهگاه امن شماره 016",
+    "latitude": 37.5498372,
+    "longitude": 45.0888187,
+    "capacity": 332,
+    "occupied": 279,
+    "availableCapacity": 53,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 016",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-017",
+    "name": "پناهگاه امن شماره 017",
+    "latitude": 37.5413623,
+    "longitude": 45.0459552,
+    "capacity": 487,
+    "occupied": 218,
+    "availableCapacity": 269,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 017",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-018",
+    "name": "پناهگاه امن شماره 018",
+    "latitude": 37.5477704,
+    "longitude": 45.0687308,
+    "capacity": 471,
+    "occupied": 378,
+    "availableCapacity": 93,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 018",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-019",
+    "name": "پناهگاه امن شماره 019",
+    "latitude": 37.5322159,
+    "longitude": 45.0929187,
+    "capacity": 275,
+    "occupied": 1,
+    "availableCapacity": 274,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 019",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-020",
+    "name": "پناهگاه امن شماره 020",
+    "latitude": 37.5317737,
+    "longitude": 45.0513786,
+    "capacity": 345,
+    "occupied": 259,
+    "availableCapacity": 86,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 020",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-021",
+    "name": "پناهگاه امن شماره 021",
+    "latitude": 37.5679992,
+    "longitude": 45.1030817,
+    "capacity": 270,
+    "occupied": 168,
+    "availableCapacity": 102,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 021",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-022",
+    "name": "پناهگاه امن شماره 022",
+    "latitude": 37.5675572,
+    "longitude": 45.1025289,
+    "capacity": 471,
+    "occupied": 183,
+    "availableCapacity": 288,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 022",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-023",
+    "name": "پناهگاه امن شماره 023",
+    "latitude": 37.5468712,
+    "longitude": 45.0683287,
+    "capacity": 487,
+    "occupied": 296,
+    "availableCapacity": 191,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 023",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-024",
+    "name": "پناهگاه امن شماره 024",
+    "latitude": 37.5370677,
+    "longitude": 45.0489989,
+    "capacity": 349,
+    "occupied": 274,
+    "availableCapacity": 75,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 024",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-025",
+    "name": "پناهگاه امن شماره 025",
+    "latitude": 37.5372028,
+    "longitude": 45.049302,
+    "capacity": 137,
+    "occupied": 16,
+    "availableCapacity": 121,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 025",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-026",
+    "name": "پناهگاه امن شماره 026",
+    "latitude": 37.556798,
+    "longitude": 45.0233588,
+    "capacity": 231,
+    "occupied": 42,
+    "availableCapacity": 189,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 026",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-027",
+    "name": "پناهگاه امن شماره 027",
+    "latitude": 37.5272977,
+    "longitude": 45.0732575,
+    "capacity": 246,
+    "occupied": 200,
+    "availableCapacity": 46,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 027",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-028",
+    "name": "پناهگاه امن شماره 028",
+    "latitude": 37.5403026,
+    "longitude": 45.0513482,
+    "capacity": 240,
+    "occupied": 49,
+    "availableCapacity": 191,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 028",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-029",
+    "name": "پناهگاه امن شماره 029",
+    "latitude": 37.5313706,
+    "longitude": 45.0498644,
+    "capacity": 203,
+    "occupied": 3,
+    "availableCapacity": 200,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": false,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 029",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-030",
+    "name": "پناهگاه امن شماره 030",
+    "latitude": 37.5349436,
+    "longitude": 45.0456835,
+    "capacity": 166,
+    "occupied": 163,
+    "availableCapacity": 3,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 030",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-031",
+    "name": "پناهگاه امن شماره 031",
+    "latitude": 37.5475259,
+    "longitude": 45.0679654,
+    "capacity": 461,
+    "occupied": 296,
+    "availableCapacity": 165,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 031",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-032",
+    "name": "پناهگاه امن شماره 032",
+    "latitude": 37.5181939,
+    "longitude": 45.065302,
+    "capacity": 219,
+    "occupied": 174,
+    "availableCapacity": 45,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 032",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-033",
+    "name": "پناهگاه امن شماره 033",
+    "latitude": 37.5368379,
+    "longitude": 45.0427408,
+    "capacity": 402,
+    "occupied": 393,
+    "availableCapacity": 9,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 033",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-034",
+    "name": "پناهگاه امن شماره 034",
+    "latitude": 37.5348887,
+    "longitude": 45.0453589,
+    "capacity": 239,
+    "occupied": 130,
+    "availableCapacity": 109,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 034",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-035",
+    "name": "پناهگاه امن شماره 035",
+    "latitude": 37.5345213,
+    "longitude": 45.04126,
+    "capacity": 228,
+    "occupied": 80,
+    "availableCapacity": 148,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 035",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-036",
+    "name": "پناهگاه امن شماره 036",
+    "latitude": 37.524773,
+    "longitude": 45.0937448,
+    "capacity": 440,
+    "occupied": 440,
+    "availableCapacity": 0,
+    "status": "full",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 036",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-037",
+    "name": "پناهگاه امن شماره 037",
+    "latitude": 37.5339306,
+    "longitude": 45.0418516,
+    "capacity": 362,
+    "occupied": 314,
+    "availableCapacity": 48,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 037",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-038",
+    "name": "پناهگاه امن شماره 038",
+    "latitude": 37.5470278,
+    "longitude": 45.0665836,
+    "capacity": 206,
+    "occupied": 48,
+    "availableCapacity": 158,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 038",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-039",
+    "name": "پناهگاه امن شماره 039",
+    "latitude": 37.5175186,
+    "longitude": 45.0711374,
+    "capacity": 367,
+    "occupied": 367,
+    "availableCapacity": 0,
+    "status": "full",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 039",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-040",
+    "name": "پناهگاه امن شماره 040",
+    "latitude": 37.5605498,
+    "longitude": 45.0854512,
+    "capacity": 439,
+    "occupied": 413,
+    "availableCapacity": 26,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 040",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-041",
+    "name": "پناهگاه امن شماره 041",
+    "latitude": 37.5352663,
+    "longitude": 45.0431352,
+    "capacity": 108,
+    "occupied": 65,
+    "availableCapacity": 43,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 041",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-042",
+    "name": "پناهگاه امن شماره 042",
+    "latitude": 37.5403566,
+    "longitude": 45.0515269,
+    "capacity": 225,
+    "occupied": 105,
+    "availableCapacity": 120,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 042",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-043",
+    "name": "پناهگاه امن شماره 043",
+    "latitude": 37.5356772,
+    "longitude": 45.0555757,
+    "capacity": 134,
+    "occupied": 134,
+    "availableCapacity": 0,
+    "status": "full",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 043",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-044",
+    "name": "پناهگاه امن شماره 044",
+    "latitude": 37.5280327,
+    "longitude": 45.0447136,
+    "capacity": 211,
+    "occupied": 166,
+    "availableCapacity": 45,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 044",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-045",
+    "name": "پناهگاه امن شماره 045",
+    "latitude": 37.5475157,
+    "longitude": 45.067863,
+    "capacity": 369,
+    "occupied": 369,
+    "availableCapacity": 0,
+    "status": "full",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 045",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-046",
+    "name": "پناهگاه امن شماره 046",
+    "latitude": 37.5372858,
+    "longitude": 45.050784,
+    "capacity": 164,
+    "occupied": 162,
+    "availableCapacity": 2,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 046",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-047",
+    "name": "پناهگاه امن شماره 047",
+    "latitude": 37.5479929,
+    "longitude": 45.0680699,
+    "capacity": 454,
+    "occupied": 454,
+    "availableCapacity": 0,
+    "status": "full",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 047",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-048",
+    "name": "پناهگاه امن شماره 048",
+    "latitude": 37.5370932,
+    "longitude": 45.0494504,
+    "capacity": 327,
+    "occupied": 139,
+    "availableCapacity": 188,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 048",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-049",
+    "name": "پناهگاه امن شماره 049",
+    "latitude": 37.5154296,
+    "longitude": 45.0634197,
+    "capacity": 423,
+    "occupied": 345,
+    "availableCapacity": 78,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 049",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-050",
+    "name": "پناهگاه امن شماره 050",
+    "latitude": 37.5256613,
+    "longitude": 45.063762,
+    "capacity": 316,
+    "occupied": 115,
+    "availableCapacity": 201,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 050",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-051",
+    "name": "پناهگاه امن شماره 051",
+    "latitude": 37.534938,
+    "longitude": 45.0586808,
+    "capacity": 120,
+    "occupied": 40,
+    "availableCapacity": 80,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 051",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-052",
+    "name": "پناهگاه امن شماره 052",
+    "latitude": 37.5194166,
+    "longitude": 45.0618026,
+    "capacity": 117,
+    "occupied": 44,
+    "availableCapacity": 73,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 052",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-053",
+    "name": "پناهگاه امن شماره 053",
+    "latitude": 37.5376955,
+    "longitude": 45.0508007,
+    "capacity": 451,
+    "occupied": 213,
+    "availableCapacity": 238,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 053",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-054",
+    "name": "پناهگاه امن شماره 054",
+    "latitude": 37.5475675,
+    "longitude": 45.0685292,
+    "capacity": 236,
+    "occupied": 236,
+    "availableCapacity": 0,
+    "status": "full",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 054",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-055",
+    "name": "پناهگاه امن شماره 055",
+    "latitude": 37.5412743,
+    "longitude": 45.0468012,
+    "capacity": 107,
+    "occupied": 47,
+    "availableCapacity": 60,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": false,
+      "vehicle": false,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 055",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-056",
+    "name": "پناهگاه امن شماره 056",
+    "latitude": 37.5348834,
+    "longitude": 45.0454872,
+    "capacity": 83,
+    "occupied": 51,
+    "availableCapacity": 32,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 056",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-057",
+    "name": "پناهگاه امن شماره 057",
+    "latitude": 37.5307568,
+    "longitude": 45.0679511,
+    "capacity": 129,
+    "occupied": 84,
+    "availableCapacity": 45,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 057",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-058",
+    "name": "پناهگاه امن شماره 058",
+    "latitude": 37.5354031,
+    "longitude": 45.0426616,
+    "capacity": 473,
+    "occupied": 469,
+    "availableCapacity": 4,
+    "status": "unavailable",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 058",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-059",
+    "name": "پناهگاه امن شماره 059",
+    "latitude": 37.5349219,
+    "longitude": 45.045577,
+    "capacity": 406,
+    "occupied": 92,
+    "availableCapacity": 314,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 059",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-060",
+    "name": "پناهگاه امن شماره 060",
+    "latitude": 37.5411581,
+    "longitude": 45.0466364,
+    "capacity": 154,
+    "occupied": 127,
+    "availableCapacity": 27,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 060",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-061",
+    "name": "پناهگاه امن شماره 061",
+    "latitude": 37.5200058,
+    "longitude": 45.0685384,
+    "capacity": 235,
+    "occupied": 34,
+    "availableCapacity": 201,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 061",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-062",
+    "name": "پناهگاه امن شماره 062",
+    "latitude": 37.5358347,
+    "longitude": 45.0478989,
+    "capacity": 130,
+    "occupied": 127,
+    "availableCapacity": 3,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 062",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-063",
+    "name": "پناهگاه امن شماره 063",
+    "latitude": 37.5336376,
+    "longitude": 45.0418778,
+    "capacity": 96,
+    "occupied": 29,
+    "availableCapacity": 67,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 063",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-064",
+    "name": "پناهگاه امن شماره 064",
+    "latitude": 37.5371999,
+    "longitude": 45.0495113,
+    "capacity": 418,
+    "occupied": 98,
+    "availableCapacity": 320,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 064",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-065",
+    "name": "پناهگاه امن شماره 065",
+    "latitude": 37.5501597,
+    "longitude": 45.0487143,
+    "capacity": 172,
+    "occupied": 122,
+    "availableCapacity": 50,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 065",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-066",
+    "name": "پناهگاه امن شماره 066",
+    "latitude": 37.5135803,
+    "longitude": 45.0482686,
+    "capacity": 288,
+    "occupied": 219,
+    "availableCapacity": 69,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 066",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-067",
+    "name": "پناهگاه امن شماره 067",
+    "latitude": 37.5354478,
+    "longitude": 45.0426553,
+    "capacity": 476,
+    "occupied": 332,
+    "availableCapacity": 144,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 067",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-068",
+    "name": "پناهگاه امن شماره 068",
+    "latitude": 37.5395412,
+    "longitude": 45.0449967,
+    "capacity": 273,
+    "occupied": 212,
+    "availableCapacity": 61,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 068",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-069",
+    "name": "پناهگاه امن شماره 069",
+    "latitude": 37.5398145,
+    "longitude": 45.0451349,
+    "capacity": 488,
+    "occupied": 132,
+    "availableCapacity": 356,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 069",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-070",
+    "name": "پناهگاه امن شماره 070",
+    "latitude": 37.5176604,
+    "longitude": 45.065237,
+    "capacity": 163,
+    "occupied": 73,
+    "availableCapacity": 90,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 070",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-071",
+    "name": "پناهگاه امن شماره 071",
+    "latitude": 37.5380463,
+    "longitude": 45.0524146,
+    "capacity": 275,
+    "occupied": 47,
+    "availableCapacity": 228,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 071",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-072",
+    "name": "پناهگاه امن شماره 072",
+    "latitude": 37.5417316,
+    "longitude": 45.0473098,
+    "capacity": 420,
+    "occupied": 345,
+    "availableCapacity": 75,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 072",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-073",
+    "name": "پناهگاه امن شماره 073",
+    "latitude": 37.5367521,
+    "longitude": 45.0426617,
+    "capacity": 469,
+    "occupied": 153,
+    "availableCapacity": 316,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 073",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-074",
+    "name": "پناهگاه امن شماره 074",
+    "latitude": 37.535488,
+    "longitude": 45.0426335,
+    "capacity": 361,
+    "occupied": 31,
+    "availableCapacity": 330,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 074",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-075",
+    "name": "پناهگاه امن شماره 075",
+    "latitude": 37.534536,
+    "longitude": 45.0419609,
+    "capacity": 360,
+    "occupied": 100,
+    "availableCapacity": 260,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 075",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-076",
+    "name": "پناهگاه امن شماره 076",
+    "latitude": 37.535965,
+    "longitude": 45.0480616,
+    "capacity": 182,
+    "occupied": 17,
+    "availableCapacity": 165,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 076",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-077",
+    "name": "پناهگاه امن شماره 077",
+    "latitude": 37.5358954,
+    "longitude": 45.0481785,
+    "capacity": 479,
+    "occupied": 30,
+    "availableCapacity": 449,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 077",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-078",
+    "name": "پناهگاه امن شماره 078",
+    "latitude": 37.5364345,
+    "longitude": 45.0481737,
+    "capacity": 231,
+    "occupied": 5,
+    "availableCapacity": 226,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 078",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-079",
+    "name": "پناهگاه امن شماره 079",
+    "latitude": 37.5343843,
+    "longitude": 45.0412637,
+    "capacity": 212,
+    "occupied": 87,
+    "availableCapacity": 125,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 079",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-080",
+    "name": "پناهگاه امن شماره 080",
+    "latitude": 37.5363094,
+    "longitude": 45.048953,
+    "capacity": 370,
+    "occupied": 203,
+    "availableCapacity": 167,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 080",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-081",
+    "name": "پناهگاه امن شماره 081",
+    "latitude": 37.5479139,
+    "longitude": 45.0646154,
+    "capacity": 130,
+    "occupied": 125,
+    "availableCapacity": 5,
+    "status": "unavailable",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 081",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-082",
+    "name": "پناهگاه امن شماره 082",
+    "latitude": 37.5547529,
+    "longitude": 45.0534131,
+    "capacity": 279,
+    "occupied": 228,
+    "availableCapacity": 51,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 082",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-083",
+    "name": "پناهگاه امن شماره 083",
+    "latitude": 37.5371607,
+    "longitude": 45.049532,
+    "capacity": 262,
+    "occupied": 224,
+    "availableCapacity": 38,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 083",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-084",
+    "name": "پناهگاه امن شماره 084",
+    "latitude": 37.5366592,
+    "longitude": 45.0484701,
+    "capacity": 217,
+    "occupied": 107,
+    "availableCapacity": 110,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 084",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-085",
+    "name": "پناهگاه امن شماره 085",
+    "latitude": 37.5447579,
+    "longitude": 45.04526,
+    "capacity": 98,
+    "occupied": 33,
+    "availableCapacity": 65,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": false,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 085",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-086",
+    "name": "پناهگاه امن شماره 086",
+    "latitude": 37.5507685,
+    "longitude": 45.0564534,
+    "capacity": 287,
+    "occupied": 244,
+    "availableCapacity": 43,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 086",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-087",
+    "name": "پناهگاه امن شماره 087",
+    "latitude": 37.5380299,
+    "longitude": 45.0567891,
+    "capacity": 468,
+    "occupied": 3,
+    "availableCapacity": 465,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 087",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-088",
+    "name": "پناهگاه امن شماره 088",
+    "latitude": 37.5513138,
+    "longitude": 45.0530366,
+    "capacity": 496,
+    "occupied": 378,
+    "availableCapacity": 118,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 088",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-089",
+    "name": "پناهگاه امن شماره 089",
+    "latitude": 37.5357844,
+    "longitude": 45.0734566,
+    "capacity": 126,
+    "occupied": 34,
+    "availableCapacity": 92,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 089",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-090",
+    "name": "پناهگاه امن شماره 090",
+    "latitude": 37.5407723,
+    "longitude": 45.0695709,
+    "capacity": 250,
+    "occupied": 250,
+    "availableCapacity": 0,
+    "status": "full",
+    "accessibility": {
+      "pedestrian": false,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 090",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-091",
+    "name": "پناهگاه امن شماره 091",
+    "latitude": 37.5289731,
+    "longitude": 45.0449405,
+    "capacity": 361,
+    "occupied": 352,
+    "availableCapacity": 9,
+    "status": "unavailable",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 091",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-092",
+    "name": "پناهگاه امن شماره 092",
+    "latitude": 37.5236602,
+    "longitude": 45.0617015,
+    "capacity": 472,
+    "occupied": 434,
+    "availableCapacity": 38,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": false,
+      "vehicle": false,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 092",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-093",
+    "name": "پناهگاه امن شماره 093",
+    "latitude": 37.5462908,
+    "longitude": 45.0712587,
+    "capacity": 152,
+    "occupied": 150,
+    "availableCapacity": 2,
+    "status": "unavailable",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 093",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-094",
+    "name": "پناهگاه امن شماره 094",
+    "latitude": 37.5269756,
+    "longitude": 45.0970733,
+    "capacity": 147,
+    "occupied": 9,
+    "availableCapacity": 138,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 094",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-095",
+    "name": "پناهگاه امن شماره 095",
+    "latitude": 37.5457199,
+    "longitude": 45.0709744,
+    "capacity": 244,
+    "occupied": 137,
+    "availableCapacity": 107,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 095",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-096",
+    "name": "پناهگاه امن شماره 096",
+    "latitude": 37.5483724,
+    "longitude": 45.0283311,
+    "capacity": 241,
+    "occupied": 241,
+    "availableCapacity": 0,
+    "status": "full",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 096",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-097",
+    "name": "پناهگاه امن شماره 097",
+    "latitude": 37.5741316,
+    "longitude": 45.0047625,
+    "capacity": 436,
+    "occupied": 436,
+    "availableCapacity": 0,
+    "status": "full",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 097",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-098",
+    "name": "پناهگاه امن شماره 098",
+    "latitude": 37.5769613,
+    "longitude": 45.0109078,
+    "capacity": 479,
+    "occupied": 479,
+    "availableCapacity": 0,
+    "status": "full",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 098",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-099",
+    "name": "پناهگاه امن شماره 099",
+    "latitude": 37.5464424,
+    "longitude": 45.0684196,
+    "capacity": 458,
+    "occupied": 228,
+    "availableCapacity": 230,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 099",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-100",
+    "name": "پناهگاه امن شماره 100",
+    "latitude": 37.5623427,
+    "longitude": 45.0696976,
+    "capacity": 442,
+    "occupied": 320,
+    "availableCapacity": 122,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 100",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-101",
+    "name": "پناهگاه امن شماره 101",
+    "latitude": 37.5656925,
+    "longitude": 45.0601936,
+    "capacity": 118,
+    "occupied": 20,
+    "availableCapacity": 98,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 101",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-102",
+    "name": "پناهگاه امن شماره 102",
+    "latitude": 37.542164,
+    "longitude": 45.0479531,
+    "capacity": 388,
+    "occupied": 388,
+    "availableCapacity": 0,
+    "status": "full",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 102",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-103",
+    "name": "پناهگاه امن شماره 103",
+    "latitude": 37.5416063,
+    "longitude": 45.0473196,
+    "capacity": 126,
+    "occupied": 15,
+    "availableCapacity": 111,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 103",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-104",
+    "name": "پناهگاه امن شماره 104",
+    "latitude": 37.5339878,
+    "longitude": 45.076857,
+    "capacity": 230,
+    "occupied": 161,
+    "availableCapacity": 69,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 104",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-105",
+    "name": "پناهگاه امن شماره 105",
+    "latitude": 37.5313545,
+    "longitude": 45.0726779,
+    "capacity": 95,
+    "occupied": 28,
+    "availableCapacity": 67,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 105",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-106",
+    "name": "پناهگاه امن شماره 106",
+    "latitude": 37.5505196,
+    "longitude": 45.0525581,
+    "capacity": 227,
+    "occupied": 227,
+    "availableCapacity": 0,
+    "status": "full",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 106",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-107",
+    "name": "پناهگاه امن شماره 107",
+    "latitude": 37.5458244,
+    "longitude": 45.0981115,
+    "capacity": 137,
+    "occupied": 103,
+    "availableCapacity": 34,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 107",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-108",
+    "name": "پناهگاه امن شماره 108",
+    "latitude": 37.5567866,
+    "longitude": 45.0265415,
+    "capacity": 329,
+    "occupied": 39,
+    "availableCapacity": 290,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 108",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-109",
+    "name": "پناهگاه امن شماره 109",
+    "latitude": 37.5346603,
+    "longitude": 45.0401172,
+    "capacity": 210,
+    "occupied": 28,
+    "availableCapacity": 182,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 109",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-110",
+    "name": "پناهگاه امن شماره 110",
+    "latitude": 37.5463668,
+    "longitude": 45.0704554,
+    "capacity": 462,
+    "occupied": 462,
+    "availableCapacity": 0,
+    "status": "full",
+    "accessibility": {
+      "pedestrian": false,
+      "vehicle": false,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 110",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-112",
+    "name": "پناهگاه امن شماره 112",
+    "latitude": 37.536818,
+    "longitude": 45.0473268,
+    "capacity": 132,
+    "occupied": 77,
+    "availableCapacity": 55,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 112",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-113",
+    "name": "پناهگاه امن شماره 113",
+    "latitude": 37.560637,
+    "longitude": 45.0845332,
+    "capacity": 391,
+    "occupied": 191,
+    "availableCapacity": 200,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 113",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-114",
+    "name": "پناهگاه امن شماره 114",
+    "latitude": 37.5627111,
+    "longitude": 45.0891783,
+    "capacity": 484,
+    "occupied": 293,
+    "availableCapacity": 191,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 114",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-115",
+    "name": "پناهگاه امن شماره 115",
+    "latitude": 37.5469574,
+    "longitude": 45.0662806,
+    "capacity": 160,
+    "occupied": 115,
+    "availableCapacity": 45,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 115",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-116",
+    "name": "پناهگاه امن شماره 116",
+    "latitude": 37.5468178,
+    "longitude": 45.0668831,
+    "capacity": 107,
+    "occupied": 96,
+    "availableCapacity": 11,
+    "status": "unavailable",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 116",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-117",
+    "name": "پناهگاه امن شماره 117",
+    "latitude": 37.5469128,
+    "longitude": 45.0669584,
+    "capacity": 431,
+    "occupied": 431,
+    "availableCapacity": 0,
+    "status": "full",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 117",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-118",
+    "name": "پناهگاه امن شماره 118",
+    "latitude": 37.5473381,
+    "longitude": 45.0671576,
+    "capacity": 397,
+    "occupied": 393,
+    "availableCapacity": 4,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": false,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 118",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-119",
+    "name": "پناهگاه امن شماره 119",
+    "latitude": 37.5461924,
+    "longitude": 45.0664536,
+    "capacity": 337,
+    "occupied": 337,
+    "availableCapacity": 0,
+    "status": "full",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 119",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-120",
+    "name": "پناهگاه امن شماره 120",
+    "latitude": 37.5422807,
+    "longitude": 45.0659514,
+    "capacity": 287,
+    "occupied": 276,
+    "availableCapacity": 11,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": true
+    },
+    "address": "ارومیه - نشانی آزمایشی 120",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-121",
+    "name": "پناهگاه امن شماره 121",
+    "latitude": 37.5711563,
+    "longitude": 45.0984022,
+    "capacity": 412,
+    "occupied": 268,
+    "availableCapacity": 144,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 121",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-122",
+    "name": "پناهگاه امن شماره 122",
+    "latitude": 37.5501151,
+    "longitude": 45.0486061,
+    "capacity": 335,
+    "occupied": 31,
+    "availableCapacity": 304,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 122",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-123",
+    "name": "پناهگاه امن شماره 123",
+    "latitude": 37.5237233,
+    "longitude": 45.0347862,
+    "capacity": 319,
+    "occupied": 114,
+    "availableCapacity": 205,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 123",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-124",
+    "name": "پناهگاه امن شماره 124",
+    "latitude": 37.5152255,
+    "longitude": 45.0647092,
+    "capacity": 491,
+    "occupied": 360,
+    "availableCapacity": 131,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 124",
+    "type": "temporary"
+  },
+  {
+    "id": "shelter-125",
+    "name": "پناهگاه امن شماره 125",
+    "latitude": 37.5461043,
+    "longitude": 45.0402897,
+    "capacity": 96,
+    "occupied": 70,
+    "availableCapacity": 26,
+    "status": "available",
+    "accessibility": {
+      "pedestrian": true,
+      "vehicle": true,
+      "wheelchair": false
+    },
+    "address": "ارومیه - نشانی آزمایشی 125",
+    "type": "temporary"
+  }
+]

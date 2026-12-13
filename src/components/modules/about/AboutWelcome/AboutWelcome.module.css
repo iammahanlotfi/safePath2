@@ -1,0 +1,43 @@
+.container {
+  min-width: 0;
+  padding: 10px 2px 17px;
+}
+
+.eyebrow {
+  color: var(--green);
+  font-size: calc(var(--font-scale)*10px);
+  font-weight: 800;
+}
+
+.container h1 {
+  margin: 5px 0;
+  color: var(--ink);
+  font-size: calc(var(--font-scale)*27px);
+  font-weight: 900;
+  line-height: 1.6;
+}
+
+.container p {
+  margin: 0;
+  color: var(--muted);
+  font-size: calc(var(--font-scale)*12px);
+  line-height: 1.9;
+}
+
+@media (max-width:767.98px) {
+  .container {
+    padding: 8px 2px 12px;
+  }
+}
+
+@media (max-width:575.98px) {
+  .container h1 {
+    font-size: calc(var(--font-scale)*25px);
+  }
+}
+
+@media (max-width:399.98px) {
+  .container h1 {
+    font-size: calc(var(--font-scale)*23px);
+  }
+}
